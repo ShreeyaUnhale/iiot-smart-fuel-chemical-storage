@@ -1,0 +1,45 @@
+# Compiled firmware and build files
+*.o
+*.a
+*.elf
+*.hex
+*.bin
+*.map
+*.eep
+*.lst
+*.d
+
+# Build directories
+build/
+dist/
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# IDE configuration
+.vscode/
+.idea/
+.arduinoIDE/
+
+# Local credentials and secrets
+.env
+.env.*
+secrets.h
+arduino_secrets.h
+credentials.h
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+*.log
+~$*
